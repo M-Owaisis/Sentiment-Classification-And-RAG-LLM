@@ -1,0 +1,11 @@
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+gensim==4.3.3
+torch==2.5.1
+transformers==4.45.2
+sentence-transformers==2.7.0
+faiss-cpu==1.7.4
+huggingface-hub>=0.20.0
+requests>=2.31.0
+
